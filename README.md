@@ -7,7 +7,7 @@ Projet académique individuel (4ᵉ année, 2025–2026).
 - Vérification de chaque appel entrant à partir de ces listes
 - Rejet automatique des appels non autorisés (Android 9 ou plus)
 - Notification indiquant la raison du blocage
-- Détection des SMS entrants
+- Alerte sonore et notification pour les SMS de numéros filtrés (le message reste dans la boîte de réception)
 
 ## Technologies
 Java, XML, Android Studio, BroadcastReceiver, TelecomManager
