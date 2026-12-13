@@ -39,8 +39,8 @@ public class SmsReceiver extends BroadcastReceiver {
         );
 
         String message = isBlacklisted
-                ? "SMS blocked (blacklist)"
-                : "SMS blocked (not on whitelist)";
+                ? "SMS filtered (blacklist)"
+                : "SMS filtered (not on whitelist)";
 
         Intent serviceIntent = new Intent(context, MyService.class);
         serviceIntent.setAction(MyService.ACTION_START_ALERT);
@@ -50,7 +50,6 @@ public class SmsReceiver extends BroadcastReceiver {
             context.startService(serviceIntent);
         }
 
-        abortBroadcast();
         NotificationHelper.showNotification(
                 context,
                 "SMS Alert",
